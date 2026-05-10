@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.9), rgba(0, 198, 255, 0.9));
+    flex-direction: column;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Cairo', sans-serif;
+    text-align: center;
+    color: #fff;
+
+}
+
+h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.service-buttons {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    background-color: #fff;
+    color: #007bff;
+    padding: 18px 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.gov-btn {
+    background: linear-gradient(90deg, #28a745, #5cd65c);
+    color: #fff;
+}
+
+.bank-btn {
+    background: linear-gradient(90deg, #ff8c00, #ffa733);
+    color: #fff;
+}
+
+.btn:active {
+    scale:(0.96);
+}
+
+@media (max-width: 600px) {
+    
+    h1 {
+        font-size: 2rem;
+    }
+
+    .btn {
+        width: 80%;
+        font-size: 1rem;
+    }
+
+}

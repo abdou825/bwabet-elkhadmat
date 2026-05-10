@@ -1,0 +1,117 @@
+:root {
+    --white: #fff;
+    --primary: #007bff;
+    --secondary: #00c6ff;
+    --dark: #333;
+}
+
+/* الصفحة */
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    text-align: center;
+    color: #fff;
+}
+
+/* العنوان */
+.page-intro {
+    margin: 20px;
+}
+
+#service-search {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin: 20px auto;
+    display: block;
+    font-size: 16px;
+}
+
+/* Grid */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 10px;
+}
+
+/* الكارت */
+.service-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 15px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.3s;
+    height: 80px;
+    color: var(--dark);
+}
+
+/* العنوان */
+.service-card h2 {
+    font-size: 1rem;
+}
+
+/* إخفاء التفاصيل */
+.service-card h3,
+.service-card p,
+.card-btn {
+    opacity: 0;
+    height: 0;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* Hover (كمبيوتر) */
+.service-card:hover {
+    height: 250px;
+}
+
+.service-card:hover h3,
+.service-card:hover p,
+.service-card:hover .card-btn {
+    opacity: 1;
+    height: auto;
+}
+
+/* Click (موبايل) */
+.service-card.active {
+    height: 250px;
+}
+
+.service-card.active h3,
+.service-card.active p,
+.service-card.active .card-btn {
+    opacity: 1;
+    height: auto;
+}
+
+/* الزر */
+.card-btn {
+    display: inline-block;
+    margin-top: 10px;
+    background: #007bff;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* موبايل */
+@media (max-width: 768px) {
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* الفوتر */
+footer {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255,255,255,0.2);
+}
